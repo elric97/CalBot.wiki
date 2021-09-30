@@ -16,7 +16,7 @@ The agile model follows something on similar lines to this above statement. So f
 The Algorithm used can be found here: [Algorithm](https://github.com/elric97/CalBot/wiki/Algorithm-to-compute-tasks-for-each-day)
 
 Now the next question comes how to make it very easy to use without adding any overhead:
-First thing comes to mind is some kind of personal assistant bot something like Google ok or Alexa, which can rearrange my tasks and break them and serve me with small goals to be achieved each day. But this is alittle ambitious goal for now. So we have started with something smaller in a hope that folks will keep adding more features in this open source project and one day it will be available in everyone's phone and helping them out at every step.
+First thing comes to mind is some kind of personal assistant bot something like Google Assistant or Alexa, which can rearrange my tasks and break them and serve me with small goals to be achieved each day. But this is alittle ambitious goal for now. So we have started with something smaller in a hope that folks will keep adding more features in this open source project and one day it will be available in everyone's phone and helping them out at every step.
 
 
 ## Then Why a bot?
