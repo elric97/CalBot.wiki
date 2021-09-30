@@ -22,9 +22,9 @@ In my Google Calendar, let's say I have few scheduled events(part of working hou
 6. Saturday-> 7 hours Conference = 7 hours booked
 7. Sunday -> All free = 0 hours booked
 
-Total available hours in one working week = 70 hours
-Total scheduled events time = 28 hours
-Total unscheduled events time = 25 hours
+Total available hours in one working week = 70 hours <br>
+Total scheduled events time = 28 hours <br>
+Total unscheduled events time = 25 hours <br>
 
 ## Algorithm
 1. First aPAS will collect list of all events from your calendar and compute available bandwidth for each day.
