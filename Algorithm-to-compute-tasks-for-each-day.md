@@ -47,4 +47,12 @@ Once all above are completed, finally our model is ready to give suggestions. Fo
 
 This algorithm can easily accomodate any changes after updation. Let's say user made changes on tuesday. So we can recompute each bucket considering  bucketsize for monday as 0(already passed) and for tuesday consider the remaining working hours and so on.
 
+## Algorithm Demonstration
+![](https://github.com/elric97/CalBot/blob/master/Design/aPAS/Algorithm-1.jpg)
+![](https://github.com/elric97/CalBot/blob/master/Design/aPAS/Algorithm-2.jpg)
+![](https://github.com/elric97/CalBot/blob/master/Design/aPAS/Algorithm-3.jpg)
+![](https://github.com/elric97/CalBot/blob/master/Design/aPAS/Algorithm-4.jpg)
+![](https://github.com/elric97/CalBot/blob/master/Design/aPAS/Algorithm-5.jpg)
+
+
 ### Note: Feel free to use this algorithm for any projects, just make sure to give credits to author.
