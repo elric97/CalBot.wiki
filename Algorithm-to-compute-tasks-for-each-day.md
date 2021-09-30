@@ -29,7 +29,7 @@ Total unscheduled events time = 25 hours <br>
 ## Algorithm
 1. First aPAS will collect list of all events from your calendar and compute available bandwidth for each day.
 2. The available bandwidth for each day(for above scenario) is 5:6:10:3:5:3:10 ratio.
-3. Now sort all events on the basis of their deadline firstly, and then number of hours secondly. 
+3. Now sort all events on the basis of their deadline firstly (earliest deadline first), and then number of hours secondly (largest remaining hours first). 
 4. Sorting in above way gives highest priority to the event which is to be completed first(deadline soon) and then if some event have same deadline then on the basis of needed hours to finish it.
 5. Now maintain 7 buckets(for each day) of size representing its available hours. We will keep filling it in next steps.
 For each unscheduled event from sorted list:
